@@ -1,0 +1,245 @@
+/* Estilos Libro Bingo - Tema Naruto */
+:root {
+  --naruto-orange: #FF8C00;
+  --naruto-yellow: #FFD700;
+  --naruto-blue: #1E90FF;
+  --naruto-dark: #8B4513;
+  --naruto-red: #DC143C;
+  --naruto-sand: #F4A460;
+}
+
+body {
+  background: linear-gradient(135deg, #f5f5dc 0%, #e6d6b5 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header estilo Konoha */
+.konoha-header {
+  background: linear-gradient(135deg, var(--naruto-orange) 0%, var(--naruto-yellow) 100%);
+  border-bottom: 5px solid var(--naruto-red);
+  padding: 2rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.konoha-header::before {
+  content: "火";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 8rem;
+  color: rgba(220, 20, 60, 0.1);
+  font-weight: bold;
+  z-index: 1;
+}
+
+.konoha-header h1 {
+  font-weight: 800;
+  text-shadow: 3px 3px 0 var(--naruto-red), 
+               6px 6px 0 rgba(0,0,0,0.1);
+  position: relative;
+  z-index: 2;
+}
+
+/* Cards estilo pergamino */
+.character-card {
+  background: linear-gradient(135deg, #fff9e6 0%, #ffecc7 100%);
+  border: 3px solid var(--naruto-dark) !important;
+  border-radius: 15px !important;
+  box-shadow: 8px 8px 0 var(--naruto-dark) !important;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.character-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--naruto-orange), var(--naruto-yellow), var(--naruto-red));
+}
+
+.character-card:hover {
+  transform: translateY(-8px) rotate(1deg);
+  box-shadow: 15px 15px 0 var(--naruto-dark) !important;
+}
+
+/* Contenedor de imagen con marco ninja */
+.card-image-container {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 3px solid var(--naruto-dark);
+  background: linear-gradient(45deg, #8B4513, #A0522D);
+  padding: 8px;
+  margin: 8px;
+  border-radius: 10px;
+}
+
+.card-image-container img {
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.character-card:hover .card-image-container img {
+  transform: scale(1.08);
+}
+
+/* Badges estilo etiquetas ninja */
+.badge {
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  border: 2px solid var(--naruto-dark);
+  border-radius: 20px;
+  padding: 0.5em 1em;
+}
+
+.badge.bg-primary {
+  background: linear-gradient(135deg, var(--naruto-blue), #4169E1) !important;
+  color: white !important;
+}
+
+.badge.bg-success {
+  background: linear-gradient(135deg, #32CD32, #228B22) !important;
+  color: white !important;
+}
+
+.badge.bg-info {
+  background: linear-gradient(135deg, var(--naruto-orange), var(--naruto-red)) !important;
+  color: white !important;
+  border: 2px solid var(--naruto-red);
+}
+
+/* Botones estilo Naruto */
+.btn-primary {
+  background: linear-gradient(135deg, var(--naruto-orange), var(--naruto-red));
+  border: 3px solid var(--naruto-dark);
+  color: white;
+  font-weight: bold;
+  border-radius: 25px;
+  box-shadow: 4px 4px 0 var(--naruto-dark);
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 6px 6px 0 var(--naruto-dark);
+  background: linear-gradient(135deg, var(--naruto-red), var(--naruto-orange));
+}
+
+.btn-outline-primary {
+  border: 3px solid var(--naruto-blue);
+  color: var(--naruto-blue);
+  font-weight: bold;
+  border-radius: 25px;
+  background: white;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+  background: var(--naruto-blue);
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Filtros estilo tablón de misiones */
+.filter-panel {
+  background: linear-gradient(135deg, #deb887, #d2b48c);
+  border: 5px solid #8B4513;
+  border-radius: 15px;
+  box-shadow: 8px 8px 0 #5D4037;
+  padding: 1.5rem;
+  position: relative;
+}
+
+.filter-panel::before {
+  content: "任務";
+  position: absolute;
+  top: -15px;
+  left: 20px;
+  background: #8B4513;
+  color: white;
+  padding: 5px 15px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+/* Inputs estilo pergamino */
+.form-control {
+  background: linear-gradient(135deg, #fff9e6, #ffecc7);
+  border: 3px solid var(--naruto-dark);
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.form-control:focus {
+  background: linear-gradient(135deg, #fff9e6, #ffecc7);
+  border-color: var(--naruto-orange);
+  box-shadow: 0 0 0 0.2rem rgba(255, 140, 0, 0.25);
+}
+
+/* Spinner personalizado */
+.spinner-border.text-primary {
+  color: var(--naruto-orange) !important;
+  border-width: 3px;
+}
+
+/* Alertas estilo mensajes ninja */
+.alert {
+  border: 3px solid;
+  border-radius: 15px;
+  font-weight: 500;
+}
+
+.alert-danger {
+  background: linear-gradient(135deg, #ffebee, #ffcdd2);
+  border-color: var(--naruto-red);
+  color: #b71c1c;
+}
+
+.alert-success {
+  background: linear-gradient(135deg, #e8f5e8, #c8e6c9);
+  border-color: #4CAF50;
+  color: #1b5e20;
+}
+
+/* Detalles de personaje - Estilo ficha ninja */
+.detail-card {
+  background: linear-gradient(135deg, #fff9e6 0%, #ffecc7 100%);
+  border: 5px solid var(--naruto-dark);
+  border-radius: 20px;
+  box-shadow: 12px 12px 0 var(--naruto-dark);
+}
+
+.detail-card .card-title {
+  color: var(--naruto-red);
+  font-weight: 800;
+  text-shadow: 2px 2px 0 var(--naruto-dark);
+  border-bottom: 3px dashed var(--naruto-orange);
+  padding-bottom: 0.5rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .konoha-header h1 {
+    font-size: 2rem;
+  }
+  
+  .character-card {
+    margin-bottom: 2rem;
+  }
+  
+  .filter-panel {
+    padding: 1rem;
+  }
+}
+
+/* Efectos de papel arrugado */
+.paper-texture {
+  background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='1' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100' height='100' filter='url(%23noise)' opacity='0.1'/%3E%3C/svg%3E");
+}
+
